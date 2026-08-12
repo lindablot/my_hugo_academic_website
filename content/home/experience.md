@@ -2,6 +2,7 @@
 # Experience widget.
 widget = "experience"  # Do not modify this line!
 active = true  # Activate this widget? true/false
+headless = true
 
 title = "Experience"
 subtitle = ""
@@ -19,27 +20,30 @@ date_format = "January 2006"
 #   Leave `date_end` empty if it's your current employer.
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
 [[experience]]
-  title = "CEO"
-  company = "GenCoin"
+  title = "Project Assistant Professor"
+  company = "Kavli IPMU"
   company_url = ""
-  location = "California"
-  date_start = "2017-01-01"
+  location = "Kashiwa, Japan"
+  date_start = "2023-12-01"
   date_end = ""
-  description = """
-  Responsibilities include:
-  
-  * Analysing
-  * Modelling
-  * Deploying
-  """
+  description = ""
 
 [[experience]]
-  title = "Professor"
-  company = "University X"
+  title = "Postdoctoral Fellow"
+  company = "Max Planck Institute for Astrophysiscs"
   company_url = ""
-  location = "California"
-  date_start = "2016-01-01"
-  date_end = "2016-12-31"
-  description = """Taught electronic engineering and researched semiconductor physics."""
+  location = "Garching, Germany"
+  date_start = "2018-10-01"
+  date_end = "2023-09-30"
+  description = ""
+
+[[experience]]
+  title = "Postdoctoral Researcher"
+  company = "Institute of Space Sciences"
+  company_url = ""
+  location = "Barcelona, Spain"
+  date_start = "2015-11-18"
+  date_end = "2018-09-30"
+  description = ""
 
 +++
